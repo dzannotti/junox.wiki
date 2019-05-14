@@ -1,3 +1,5 @@
+[[Juno 60|Juno60 Home]] > [[DCO|Juno60 DCO]] > Requirements
+
 # Aliasing
 Aliasing refers to the distortion or artifact that results when the signal reconstructed from samples is different from the original continuous signal. It is particularly evident in trivial waveforms (like a square wave that only has the values +1 and -1). [Example of the sound can be found here](https://en.wikipedia.org/wiki/Aliasing).
 
