@@ -8,8 +8,9 @@
 * `yarn` (this will install all depedencies)
 
 # Run development environment
-`yarn start`
-open browser to [http://localhost:8080](http://localhost:8080)
+`yarn start`  
+open browser to [http://localhost:8080](http://localhost:8080)  
+Upon changes it should automatically refresh or hot reload as needed
 
 # Tasks
 After the setup you can choose which task to run using the syntax `yarn <taskname>`  
